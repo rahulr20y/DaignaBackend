@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+
+# Project specific
+*.log
+creds.json
+ref.txt
+rootkey.csv
+mysql_data/
+*.pot

@@ -1,0 +1,23 @@
+$ docker exec -it <DOCKER_CONTAINER_NAME> /bin/bash
+docker exec -it api-dev /bin/bash
+python manage.py runserver 0.0.0.0:8000
+python manage.py makemigratation
+python manage.py migrate
+docker exec -it <DOCKER_CONTAINER_NAME> /bin/bash
+
+docker-compose up
+sudo chmod -R ug+w .;
+sudo chown -R $USER:$USER .
+sudo chmod uga+r /var/www
+sudo chmod uga+r .
+
+sudo chown -R akito /home/rahul/Desktop/e-com/api/familytree/
+
+docker stop <DOCKER_CONTAINER_NAME>
+docker rm <DOCKER_CONTAINER_NAME>
+docker rmi <DOCKER_IMAGE_NAME>
+
+docker build -t imagename .
+
+ssh -i "bisharasocial.pem" ubuntu@ec2-18-217-26-41.us-east-2.compute.amazonaws.com
+
